@@ -1,4 +1,4 @@
-/* Color Beneath the Surface — one crowd, several ways of painting it.
+/* Colors Show Up — one crowd, several ways of painting it.
  *
  * crowd.png is the only line art. Each style is a finished picture of the same
  * crowd with its lines lifted out (styles/*.webp, made by tools/build_styles.py),

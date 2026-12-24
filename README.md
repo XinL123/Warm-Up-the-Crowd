@@ -1,11 +1,11 @@
-# Color Beneath the Surface
+# Colors Show Up
 
 An interactive hand-drawn crowd you can touch. At first everyone looks much the
 same: black lines on white paper. Move your hand over someone and they stretch
 like jelly, play a small melody of their own, and slowly show the color they were
 keeping underneath. Go around all 79 of them until the whole crowd is warm.
 
-[https://xinl123.github.io/Color-Beneath-the-Surface/](https://xinl123.github.io/Color-Beneath-the-Surface/) 👈 Try it (sound on)
+[https://xinl123.github.io/Colors-Show-Up/](https://xinl123.github.io/Colors-Show-Up/) 👈 Try it (sound on)
 
 ![A hand-drawn crowd, some of its people turned into colorful fluff](cover.jpg)
 
